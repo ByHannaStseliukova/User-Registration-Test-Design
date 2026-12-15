@@ -1,0 +1,70 @@
+# Requirements Analysis
+
+This document contains questions and ambiguities identified during the analysis of the hypothetical user registration requirements.
+
+## REQ-01. Username
+
+**Questions for clarification:**
+
+1. Which character types are allowed in the username?
+2. Is the username case-sensitive?
+3. How are Unicode characters counted when checking the minimum and maximum length?
+
+**Status:** Needs clarification.
+
+---
+
+## REQ-02. Email
+
+**Questions for clarification:**
+
+1. Are all email domains allowed, or only specific domains?
+2. Which email validation rules are used to determine whether an address has a valid format?
+3. Does the system normalize email addresses to lowercase? 
+4. Is email uniqueness checked without considering letter case?
+
+**Status:** Needs clarification.
+
+---
+
+## REQ-03. Password
+
+**Questions for clarification:**
+
+1. Which character types are allowed in passwords?
+2. Are there password complexity requirements (for example, at least one uppercase letter, one digit, or one special character)?
+3. Is the password case-sensitive?
+4. How are Unicode characters counted when checking password length?
+
+**Status:** Needs clarification.
+
+---
+
+## REQ-04. Age
+
+**Questions for clarification:**
+
+1. Is age entered as a number of years or as a date of birth?
+2. Are fractional age values allowed (e.g. `18.5`), or only whole numbers?
+
+**Status:** Needs clarification.
+
+---
+
+## REQ-05. Country
+
+No additional clarification questions identified at this stage.
+
+---
+
+## REQ-06. Registration Submission
+
+No additional clarification questions identified at this stage.
+
+---
+
+## Notes
+
+- The requirements are hypothetical and intended for educational test design.
+- Questions listed in this document must be clarified before finalizing expected results for affected test cases.
+- No assumptions about unspecified system behavior are treated as confirmed requirements.
