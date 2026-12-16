@@ -12,7 +12,7 @@
 |---|---|
 | Username | `Anna` |
 | Email | `anna@example.com` |
-| Password | `Password123` |
+| Password | `Amber-7!` |
 | Age | `25` |
 | Country | `France` |
 
@@ -42,7 +42,7 @@ Registration is successful because all five fields contain valid data.
 |---|---|
 | Username | Empty |
 | Email | `anna@example.com` |
-| Password | `Password123` |
+| Password | `Amber-7!` |
 | Age | `25` |
 | Country | `France` |
 
@@ -70,7 +70,7 @@ Registration is not successful because the Username field is empty.
 |---|---|
 | Username | `Al` |
 | Email | `anna@example.com` |
-| Password | `Password123` |
+| Password | `Amber-7!` |
 | Age | `25` |
 | Country | `France` |
 
@@ -98,7 +98,7 @@ Registration is not successful because the Username contains fewer than 3 charac
 |---|---|
 | Username | `Ann` |
 | Email | `anna@example.com` |
-| Password | `Password123` |
+| Password | `Amber-7!` |
 | Age | `25` |
 | Country | `France` |
 
@@ -126,7 +126,7 @@ Registration is successful because the Username meets the minimum length require
 |---|---|
 | Username | `AlexanderJoseph` |
 | Email | `anna@example.com` |
-| Password | `Password123` |
+| Password | `Amber-7!` |
 | Age | `25` |
 | Country | `France` |
 
@@ -154,7 +154,7 @@ Registration is successful because the Username meets the maximum length require
 |---|---|
 | Username | `AlexanderMichael` |
 | Email | `anna@example.com` |
-| Password | `Password123` |
+| Password | `Amber-7!` |
 | Age | `25` |
 | Country | `France` |
 
@@ -182,7 +182,7 @@ Registration is not successful because the Username exceeds the maximum length o
 |---|---|
 | Username | `Anna` |
 | Email | Empty |
-| Password | `Password123` |
+| Password | `Amber-7!` |
 | Age | `25` |
 | Country | `France` |
 
@@ -350,7 +350,7 @@ Registration is not successful because the Password exceeds the maximum length o
 |---|---|
 | Username | `Anna` |
 | Email | `anna@example.com` |
-| Password | `Password123` |
+| Password | `Amber-7!` |
 | Age | Empty |
 | Country | `France` |
 
@@ -378,7 +378,7 @@ Registration is not successful because the Age field is empty.
 |---|---|
 | Username | `Anna` |
 | Email | `anna@example.com` |
-| Password | `Password123` |
+| Password | `Amber-7!` |
 | Age | `17` |
 | Country | `France` |
 
@@ -406,7 +406,7 @@ Registration is not successful because the Age is below the minimum allowed valu
 |---|---|
 | Username | `Anna` |
 | Email | `anna@example.com` |
-| Password | `Password123` |
+| Password | `Amber-7!` |
 | Age | `18` |
 | Country | `France` |
 
@@ -434,7 +434,7 @@ Registration is successful because the Age meets the minimum value requirement a
 |---|---|
 | Username | `Anna` |
 | Email | `anna@example.com` |
-| Password | `Password123` |
+| Password | `Amber-7!` |
 | Age | `100` |
 | Country | `France` |
 
@@ -462,7 +462,7 @@ Registration is successful because the Age meets the maximum value requirement a
 |---|---|
 | Username | `Anna` |
 | Email | `anna@example.com` |
-| Password | `Password123` |
+| Password | `Amber-7!` |
 | Age | `101` |
 | Country | `France` |
 
@@ -490,7 +490,7 @@ Registration is not successful because the Age exceeds the maximum allowed value
 |---|---|
 | Username | `Anna` |
 | Email | `anna@example.com` |
-| Password | `Password123` |
+| Password | `Amber-7!` |
 | Age | `25` |
 | Country | Empty |
 
